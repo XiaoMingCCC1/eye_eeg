@@ -18,6 +18,10 @@
 !/ouhe/pac_coupling_statistical_analysis.py
 !/ouhe/pac_region_pairwise_stats_violin.py
 !/ouhe/pac_revision_supplement.py
+
+# --- 第五章结果：混合模型与年龄分析 ---
+!/ouhe/results_ch5/
+!/ouhe/results_ch5/**
 !/eye_eeg_coupling_analysis.py
 
 # --- 分析代码：SPRiNT 参数拟合 ---
